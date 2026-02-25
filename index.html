@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>For Paula ✨</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- Intro Screen -->
+<div id="intro" class="intro">
+    <h1 class="fade-in">For Paula...</h1>
+    <button onclick="enterSite()">Enter</button>
+</div>
+
+<!-- Main Content -->
+<div id="main" class="main hidden">
+
+    <div class="card">
+
+        <h2 class="glow-text">Happy Birthday Paula 🎉</h2>
+
+        <!-- Main Photo -->
+        <img src="paula.jpg" class="photo" id="mainPhoto">
+
+        <!-- Gallery -->
+        <div class="gallery">
+            <img src="porsche.jpg" onclick="changePhoto(this.src)">
+            <img src="pp.jpg" onclick="changePhoto(this.src)">
+            <img src="bestie.jpg" onclick="changePhoto(this.src)">
+        </div>
+
+        <!-- Video -->
+        <div class="video-container">
+            <video controls>
+                <source src="video.mp4" type="video/mp4">
+            </video>
+        </div>
+
+        <p class="reveal-text">
+            You are light in human form ✨<br>
+            May this year unlock new dreams,<br>
+            new wins, and endless happiness 💖
+        </p>
+
+    </div>
+
+    <!-- Floating Avatar -->
+    <div class="avatar">
+        <img src="paula.jpg">
+    </div>
+
+</div>
+
+<audio id="music" src="better.mp3"></audio>
+
+<script src="script.js"></script>
+</body>
+</html>
